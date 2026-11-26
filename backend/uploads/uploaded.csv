@@ -1,0 +1,10 @@
+
+order_id,customer,product,quantity,price,city
+101,Rahul,Laptop,1,50000,Delhi
+102,Priya,Mouse,2,500,Mumbai
+103,Amit,Keyboard,1,1200,Pune
+104,,Monitor,1,invalid,Delhi
+105,Neha,Mouse,2,500,Mumbai
+102,Priya,Mouse,2,500,Mumbai
+106,Rohit,Laptop,-1,50000,Jaipur
+107,Simran,Keyboard,1,1200,
